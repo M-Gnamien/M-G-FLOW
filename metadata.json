@@ -1,0 +1,8 @@
+{
+  "name": "Remix M-G FLOW",
+  "description": "Application de gestion de production hors ligne pour PME industrielles en Afrique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

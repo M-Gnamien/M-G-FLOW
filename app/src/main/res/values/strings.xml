@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">M-G FLOW</string>
+    <string name="app_tagline">Pilotage Industriel</string>
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_production">Production</string>
+    <string name="nav_teams">Équipes</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_incidents">Incidents</string>
+    <string name="nav_reports">Rapports</string>
+    <string name="cd_hero_banner">Bannière industrielle M-G FLOW</string>
+    <string name="cd_add">Ajouter</string>
+    <string name="cd_edit">Modifier</string>
+    <string name="cd_delete">Supprimer</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_share">Partager le rapport</string>
+    <string name="cd_close">Fermer</string>
+    <string name="cd_previous">Période précédente</string>
+    <string name="cd_next">Période suivante</string>
+    <string name="cd_search">Rechercher</string>
+    <string name="cd_clear">Effacer</string>
+</resources>
