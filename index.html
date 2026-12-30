@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>M-G FLOW — Gestion de Production</title>
+  <meta name="description" content="Application de gestion de production hors ligne pour PME industrielles en Afrique." />
+  <meta name="theme-color" content="#0D1B2A" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="M-G FLOW" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <main class="main-content" id="app-root" aria-live="polite"></main>
+
+    <button id="global-fab" class="fab hidden" type="button" aria-label="Ajouter">+</button>
+
+    <nav class="bottom-nav" aria-label="Navigation principale">
+      <button class="nav-item active" data-tab="dashboard" type="button">
+        <span class="nav-icon-wrap">⊞</span>
+        <span>Accueil</span>
+      </button>
+      <button class="nav-item" data-tab="production" type="button">
+        <span class="nav-icon-wrap">⚙</span>
+        <span>Production</span>
+      </button>
+      <button class="nav-item" data-tab="teams" type="button">
+        <span class="nav-icon-wrap">👥</span>
+        <span>Équipes</span>
+      </button>
+      <button class="nav-item" data-tab="stock" type="button">
+        <span class="nav-icon-wrap">📦</span>
+        <span>Stock</span>
+      </button>
+      <button class="nav-item" data-tab="incidents" type="button">
+        <span class="nav-icon-wrap">⚠<span id="incident-nav-badge" class="nav-badge hidden">0</span></span>
+        <span>Incidents</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="toast-root" class="toast hidden" role="status"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
